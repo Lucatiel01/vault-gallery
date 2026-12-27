@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back photo card peeking out (mint outline, tilted left) -->
+    <group
+        android:pivotX="59"
+        android:pivotY="47"
+        android:rotation="-7">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M45,30 L73,30 Q77,30 77,34 L77,60 Q77,64 73,64 L45,64 Q41,64 41,60 L41,34 Q41,30 45,30 Z"
+            android:strokeColor="#62B79B"
+            android:strokeWidth="2.4" />
+    </group>
+    <!-- Front photo card (tilted right) with landscape and sun -->
+    <group
+        android:pivotX="50"
+        android:pivotY="55"
+        android:rotation="3">
+        <path
+            android:fillColor="#EDF5F1"
+            android:pathData="M38,38 L62,38 Q67,38 67,43 L67,67 Q67,72 62,72 L38,72 Q33,72 33,67 L33,43 Q33,38 38,38 Z" />
+        <path
+            android:fillColor="#E9B872"
+            android:pathData="M61,42 m-3.2,0 a3.2,3.2 0,1 1,6.4 0 a3.2,3.2 0,1 1,-6.4 0" />
+        <path
+            android:fillColor="#1B4A3D"
+            android:pathData="M35.5,68 L46.5,51 L56.5,68 Z" />
+        <path
+            android:fillColor="#2C6B58"
+            android:pathData="M49,68 L59,54.5 L66.5,68 Z" />
+    </group>
+</vector>
